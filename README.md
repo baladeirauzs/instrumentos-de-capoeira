@@ -35,9 +35,9 @@ Se já existir uma skill com esse nome, preserve-a antes de atualizar. Em outros
 
 ![Berimbau em seis ângulos](references/Berimbau-Seis-Angulos.png)
 
-![Atabaque em seis ângulos](references/Atabaque-Seis-Angulos-Inclinados.png)
-
 ![Caxixi em seis ângulos](references/Caxixi-Seis-Angulos-Trama-Continua.png)
+
+![Atabaque em seis ângulos](references/Atabaque-Seis-Angulos-Inclinados.png)
 
 As ilustrações foram geradas e revisadas para orientar a skill. Fotografias particulares de estudo não foram incluídas. As medidas são referências visuais, não um manual universal de fabricação.
 
