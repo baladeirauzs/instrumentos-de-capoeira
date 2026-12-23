@@ -7,6 +7,7 @@ Skill de IA para representar instrumentos da capoeira com fidelidade cultural, a
 - Berimbau: verga, arame, cabaça, rami e proporções.
 - Caxixi: forma, trama, alça, base e escala de instrumento de mão.
 - Atabaque: casco, couro, anéis, cordas de sisal, cunhas e simetria.
+- Pandeiro: couro, aro cilíndrico, seis platinelas, janelas e ferragens consistentes em qualquer perspectiva.
 - Validação de anatomia em múltiplos ângulos.
 
 ## Instalação no Codex
@@ -38,6 +39,8 @@ Se já existir uma skill com esse nome, preserve-a antes de atualizar. Em outros
 ![Caxixi em seis ângulos](references/Caxixi-Seis-Angulos-Trama-Continua.png)
 
 ![Atabaque em seis ângulos](references/Atabaque-Seis-Angulos-Inclinados.png)
+
+![Pandeiro em seis ângulos](references/Pandeiro-Seis-Angulos.png)
 
 As ilustrações foram geradas e revisadas para orientar a skill. Fotografias particulares de estudo não foram incluídas. As medidas são referências visuais, não um manual universal de fabricação.
 
