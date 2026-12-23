@@ -44,7 +44,7 @@ Na descrição oral, pronuncie caxixi com a última sílaba tônica: **caxixí**
 
 ## Berimbau: modelo visual aprovado e controle de erros (23/12/2026)
 
-Referência principal do padrão visual do Instrutor Baladeira: `references/Berimbau-Dark.png` (wallpaper aprovado). Sempre que houver criação de berimbau, abra essa imagem e use-a para manter a identidade geométrica do instrumento em qualquer ângulo ou estilo, salvo pedido explícito de teste somente pela descrição. A figura é referência de aparência, não uma especificação de fabricação; as regras de fixação de ponta a ponta continuam prevalecendo.
+Referências principais do padrão visual do Instrutor Baladeira: `references/Berimbau-Dark.png` (wallpaper aprovado) e `references/Berimbau-Seis-Angulos.png` (prancha aprovada). Sempre que houver criação de berimbau, abra essa imagem e use-a para manter a identidade geométrica do instrumento em qualquer ângulo ou estilo, salvo pedido explícito de teste somente pela descrição. A figura é referência de aparência, não uma especificação de fabricação; as regras de fixação de ponta a ponta continuam prevalecendo.
 
 ### Descrição espacial detalhada
 - Imagine a imagem lateral com a extremidade superior à direita, a inferior à esquerda, eixo inclinado em diagonal. A verga é uma única vara longa, estreita, discretamente afunilada, de madeira marrom-dourada, com veios longitudinais, leves irregularidades naturais e acabamento suavemente polido. Seu perfil forma uma curva moderada e contínua, sem curva abrupta nem segunda peça.
@@ -64,12 +64,16 @@ Referência principal do padrão visual do Instrutor Baladeira: `references/Beri
 
 A descrição a seguir preserva o modelo de caxixi validado pelo Instrutor Baladeira. Quando disponível, abra uma fotografia autorizada de caxixi tradicional como referência complementar; a foto particular de estudo não integra esta versão pública.
 
-- Corpo de cesta trançada de fibras naturais bege/palha, em tronco de cone, mais largo embaixo e ligeiramente afunilado no alto. Não é um vaso, uma esfera, uma bolsa, uma cesta totalmente fechada em cima ou um cone pontudo.
+- Corpo de cesta trançada de fibras naturais bege/palha, em tronco de cone, mais largo embaixo e ligeiramente afunilado no alto. Não é um vaso, uma esfera, uma bolsa, uma cesta aberta em cima ou um cone pontudo.
 - Base rígida de cabaça cortada em disco circular, discreta e marrom, visível abaixo do trançado, com borda natural. O corpo deve repousar nessa base.
-- Uma alça alta e arredondada na forma de um U invertido, presa em dois lados opostos próximos à abertura superior; sua fibra também é envolvida em trama regular. A alça tem vão livre para os dedos e não parece uma alça de arame, corda solta ou puxador minúsculo.
+- Uma alça alta e arredondada na forma de um U invertido, presa em dois lados opostos na borda superior trançada e fechada; sua fibra também é envolvida em trama regular. A alça tem vão livre para os dedos e não parece uma alça de arame, corda solta ou puxador minúsculo.
 - Trama realista: tiras delicadas, horizontais, com pequenas fibras verticais estruturais; leves irregularidades naturais, pequenas aberturas escuras e textura de fibra. Sem padrões de plástico, listras grossas, laços aleatórios, deformações ou efeito de cesta gigante.
-- Em diferentes ângulos, mantenha o mesmo corpo, base, alça e proporções: frontal com U visível, três-quartos revelando a profundidade do trançado, lateral com alça aparentemente estreita, vista superior mostrando o contorno da abertura/alça e inferior mostrando o disco de cabaça. A perspectiva muda a aparência, não a anatomia. Se em conjunto com berimbau, o caxixi deve ser de mão, proporcional aos demais instrumentos.
+- Em diferentes ângulos, mantenha o mesmo corpo, base, alça e proporções: frontal com U visível, três-quartos revelando a profundidade do trançado, lateral com alça aparentemente estreita, vista superior mostrando o topo fechado pelo próprio trançado e o contorno da alça e inferior mostrando o disco de cabaça. A perspectiva muda a aparência, não a anatomia. Se em conjunto com berimbau, o caxixi deve ser de mão, proporcional aos demais instrumentos.
 - Valide a silhueta e a textura pela descrição e pela referência autorizada, quando disponível. Se uma geração produzir caxixi deformado, refaça com a referência e não aprove só porque parece uma cesta genérica. Não afirme proporções exatas ou detalhes ocultos sem evidência visual.
+
+### Fechamento superior do caxixi
+
+O corpo do caxixi é fechado também na parte superior, diretamente abaixo do arco da alça. O topo é totalmente preenchido pela mesma trama de fibras naturais bege/palha do corpo, com continuidade visual e textura trançada; não é uma tampa de madeira, disco de cabaça, tecido ou abertura circular. Não deixar buraco nem mostrar o interior do caxixi em nenhum ângulo. O único vão livre é o espaço da alça em U invertido, acima desse topo trançado, para os dedos. As duas pontas da alça se prendem a lados opostos do topo fechado. A trama mantém pequenas frestas naturais, não uma abertura que deixe o conteúdo cair. Verificar com atenção vista superior e inclinada; rejeitar qualquer aparência de cesta aberta. Esta regra substitui descrições anteriores de abertura superior.
 
 ## Escala relativa obrigatória do caxixi
 
