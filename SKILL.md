@@ -62,6 +62,9 @@ Referência principal do padrão visual do Instrutor Baladeira: `references/Beri
 
 ## Caxixi: referência visual obrigatória para o estilo do usuário
 
+A prancha `references/Caxixi-Seis-Angulos-Trama-Continua.png` foi aprovada integralmente pelo Instrutor Baladeira em 23/12/2026. É a referência principal para forma, materiais, fechamento elevado, continuidade das fibras e simetria em todos os ângulos. Reproduzir este desenho como padrão; outras fotos autorizadas servem somente como complemento.
+
+
 A descrição a seguir preserva o modelo de caxixi validado pelo Instrutor Baladeira. Quando disponível, abra uma fotografia autorizada de caxixi tradicional como referência complementar; a foto particular de estudo não integra esta versão pública.
 
 - Corpo de cesta trançada de fibras naturais bege/palha, em tronco de cone, mais largo embaixo e ligeiramente afunilado no alto. Não é um vaso, uma esfera, uma bolsa, uma cesta aberta em cima ou um cone pontudo.
@@ -73,7 +76,13 @@ A descrição a seguir preserva o modelo de caxixi validado pelo Instrutor Balad
 
 ### Fechamento superior do caxixi
 
-O corpo do caxixi é fechado também na parte superior, diretamente abaixo do arco da alça. O topo é totalmente preenchido pela mesma trama de fibras naturais bege/palha do corpo, com continuidade visual e textura trançada; não é uma tampa de madeira, disco de cabaça, tecido ou abertura circular. Não deixar buraco nem mostrar o interior do caxixi em nenhum ângulo. O único vão livre é o espaço da alça em U invertido, acima desse topo trançado, para os dedos. As duas pontas da alça se prendem a lados opostos do topo fechado. A trama mantém pequenas frestas naturais, não uma abertura que deixe o conteúdo cair. Verificar com atenção vista superior e inclinada; rejeitar qualquer aparência de cesta aberta. Esta regra substitui descrições anteriores de abertura superior.
+O corpo do caxixi é fechado também na parte superior, diretamente abaixo do arco da alça. O topo é totalmente preenchido pela mesma trama de fibras naturais bege/palha do corpo, com continuidade visual e textura trançada; não é uma tampa de madeira, disco de cabaça, tecido ou abertura circular. Sua geometria NÃO é plana: as fibras continuam de modo integral a partir da borda, subindo em inclinação dos dois lados até uma pequena coroa central mais alta, de perfil suavemente angular ou arredondado, discretamente achatada na zona mais alta, formando uma cúpula baixa. A trama passa por cima dessa cúpula e desce pelo lado oposto. Não fazer disco horizontal chato, ápice pontudo ou tampa separada. Em vista lateral, relevo visível sob a alça; em vista superior, trançado contínuo com volume real. O contorno corresponde à marcação aprovada pelo Instrutor Baladeira; a linha vermelha era somente guia visual, não parte do instrumento. Não deixar buraco nem mostrar o interior do caxixi em nenhum ângulo. O único vão livre é o espaço da alça em U invertido, acima desse topo trançado, para os dedos. As duas pontas da alça se prendem a lados opostos do topo fechado. A trama mantém pequenas frestas naturais, não uma abertura que deixe o conteúdo cair. Verificar com atenção vista superior e inclinada; rejeitar qualquer aparência de cesta aberta. Esta regra substitui descrições anteriores de abertura superior.
+
+
+
+### Continuidade estrutural e simetria do caxixi
+
+As colunas longitudinais de fibra natural são arcos contínuos de base a base: cada haste nasce na borda da base de cabaça, sobe pela lateral, curva-se para dentro e passa sobre a coroa elevada, descendo pela lateral oposta até a borda oposta da cabaça. Os fios transversais passam alternadamente por cima e por baixo dessas mesmas colunas, inclusive na coroa; jamais interromper as colunas no ombro para colocar uma trama circular avulsa ou uma tampa independente. A coroa trançada é elevada e suavemente angular, sem ponta aguda. A estrutura inteira deve ser simétrica em torno de um único eixo: corpo arredondado, base circular e coroa centradas; colunas uniformemente espaçadas, duas pernas da alça igualmente altas e fixadas em pontos opostos. Na vista frontal, silhueta bilateral simétrica, sem lado mais alto, afundado ou estufado. Perspectivas inclinadas rotacionam o objeto completo; nunca entortar o corpo, alça ou trançado para produzir outro ângulo. Verificar em particular as vistas superior esquerda e superior direita e a vista elevada para comprovar o caminho contínuo das fibras.
 
 ## Escala relativa obrigatória do caxixi
 
