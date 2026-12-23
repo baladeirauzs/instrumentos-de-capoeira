@@ -26,7 +26,7 @@ Um berimbau é uma vara comprida de madeira curvada para um lado, sustentada por
 
 1. Escolha uma referência real de berimbau de capoeira: foto autorizada pelo usuário quando existir ou fonte cultural confiável. Observe o contorno da verga, o lado do arame, a cabaça e o rami antes de criar. Não inferir a relação espacial apenas de uma visão frontal ambígua.
 2. Para gerar imagem, descreva explicitamente em relação ao observador uma única orientação (exemplo lateral: verga arqueada à esquerda, arame à direita no interior do arco, cabaça à esquerda da verga no exterior, rami envolvendo verga e arame). Repita a restrição em cada berimbau se houver vários. Para silhuetas/vetores, construa as partes separadas mantendo o encaixe real e preserve a mesma geometria ao mudar de ângulo.
-3. Use o diagrama local `references/anatomia-lateral.svg` como esquema de relações, não como medida de fabricação. Consulte a foto real para realismo, materiais, detalhes da boca e mãos.
+3. Use a prancha aprovada `references/Berimbau-Seis-Angulos.png` para conferir as relações espaciais, não como medida de fabricação. Consulte a foto real para realismo, materiais, detalhes da boca e mãos.
 4. Inspecione visualmente a criação em zoom antes de entregar. Confira separadamente cada berimbau, inclusive os pequenos ao fundo. Todos devem passar: verga única e curva contínua; arame único fixado exatamente de ponta superior a ponta inferior, sem madeira sobrando além da fixação; cabaça externa no lado oposto; rami funcional em contato; sem anexos aleatórios. Se um detalhe essencial estiver escondido pelo ângulo, confira a coerência com a referência e não invente.
 5. Se a imagem gerada tiver deformação, não aprove. Faça nova geração com referência visual real ou construa um desenho vetorial coerente adequado à arte. Se não puder garantir fidelidade, prefira informar a limitação e, quando a composição permitir, omitir o instrumento deformado em vez de fingir que está correto. Nunca alterar logotipos originais do usuário para encaixar o desenho.
 
@@ -44,7 +44,7 @@ Na descrição oral, pronuncie caxixi com a última sílaba tônica: **caxixí**
 
 ## Berimbau: modelo visual aprovado e controle de erros (23/12/2026)
 
-Referências principais do padrão visual do Instrutor Baladeira: `references/Berimbau-Dark.png` (wallpaper aprovado) e `references/Berimbau-Seis-Angulos.png` (prancha aprovada). Sempre que houver criação de berimbau, abra essa imagem e use-a para manter a identidade geométrica do instrumento em qualquer ângulo ou estilo, salvo pedido explícito de teste somente pela descrição. A figura é referência de aparência, não uma especificação de fabricação; as regras de fixação de ponta a ponta continuam prevalecendo.
+Referência principal do padrão visual do Instrutor Baladeira: `references/Berimbau-Seis-Angulos.png` (prancha aprovada). Sempre que houver criação de berimbau, abra essa imagem e use-a para manter a identidade geométrica do instrumento em qualquer ângulo ou estilo, salvo pedido explícito de teste somente pela descrição. A figura é referência de aparência, não uma especificação de fabricação; as regras de fixação de ponta a ponta continuam prevalecendo.
 
 ### Descrição espacial detalhada
 - Imagine a imagem lateral com a extremidade superior à direita, a inferior à esquerda, eixo inclinado em diagonal. A verga é uma única vara longa, estreita, discretamente afunilada, de madeira marrom-dourada, com veios longitudinais, leves irregularidades naturais e acabamento suavemente polido. Seu perfil forma uma curva moderada e contínua, sem curva abrupta nem segunda peça.
@@ -81,11 +81,11 @@ O caxixi é um chocalho pequeno de mão. Seu corpo e sua alça devem caber na m�
 
 ## Atabaque: padrão visual consolidado do Instrutor Baladeira
 
-Referências visuais aprovadas: `references/Atabaque-Em-Pe-Dark.png` e `references/Atabaque-Seis-Angulos-Inclinados.png` (23/12/2026). Se o usuário pedir teste só pela skill, não anexe a imagem. Não renderize suporte de madeira externo nem alça de transporte. As regras consolidadas abaixo descrevem o padrão aprovado; são proporções visuais, não medidas universais de fabricação.
+Referências visuais aprovadas: `references/Atabaque-Seis-Angulos-Inclinados.png` (23/12/2026). Se o usuário pedir teste só pela skill, não anexe a imagem. Não renderize suporte de madeira externo nem alça de transporte. As regras consolidadas abaixo descrevem o padrão aprovado; são proporções visuais, não medidas universais de fabricação.
 
 ### Casco, proporções, alinhamento e materiais
 
-- Tambor alto de madeira marrom-avermelhada, aduelas verticais e veios naturais, corpo oco de curva contínua e discreta: centro ligeiramente mais largo que a boca superior, base claramente mais estreita. Preserve a proporção do modelo em pé aprovado, com bojo discreto e as larguras relativas. Reconstrua a geometria em vez de estirar pixels.
+- Tambor alto de madeira marrom-avermelhada, aduelas verticais e veios naturais, corpo oco de curva contínua e discreta: centro ligeiramente mais largo que a boca superior, base claramente mais estreita. Preserve a proporção do modelo aprovado na prancha de seis ângulos, com bojo discreto e as larguras relativas. Reconstrua a geometria em vez de estirar pixels.
 - Couro bege natural esticado na boca superior; boca inferior aberta, sem couro nem pedestal. Couro, boca de baixo e anéis têm o mesmo eixo longitudinal reto e planos perpendiculares ao eixo, paralelos entre si. Todas as aduelas acabam à mesma altura em cada borda. Se inclinar, rotacionar todo o instrumento, sem torcer topo ou anéis. Cordas de fibra bege, cunhas de madeira marrom e ferro escuro quase preto.
 - Em perspectiva, círculos aparecem como elipses; não confundir isso com deformação física. Vista superior mostra couro, inferior mostra abertura escura, três quartos revela profundidade. Preserve a geometria em toda vista. Em grupo de instrumentos, manter escala real em relação ao berimbau, pandeiro e caxixi pequeno de mão. Sem alça de transporte ou suporte de madeira externo.
 
@@ -114,7 +114,7 @@ Verifique separadamente: (1) altura/diâmetro e três larguras; simetria, eixo e
 
 ### Refinamentos de proporção, cunhas e primeiro X
 
-- Comprimento do casco: manter a proporção da referência em pé aprovada, preservando as larguras relativas e alturas normalizadas de nós e anéis. Não estirar pixels.
+- Comprimento do casco: manter a proporção da prancha de seis ângulos aprovada, preservando as larguras relativas e alturas normalizadas de nós e anéis. Não estirar pixels.
 - Cunha em rampa tridimensional: reduzir simultaneamente largura e espessura de cima para baixo. O topo é largo e espesso, a base é mais estreita e menos espessa, porém romba. Visto de frente, trapézio afunilado; visto de lado, rampa com inclinação ainda mais pronunciada, topo significativamente mais espesso e extremidade baixa fina mas romba; em três quartos, ambas as reduções evidentes e volume real. A face inclinada não deve se confundir com uma chapa. Nunca uma chapa plana de espessura constante com apenas contorno afunilado. Manter alternância no aro.
 - Primeiro trançado: todos os X têm o mesmo módulo angular, altura (15%–20% do comprimento total), abertura e ângulos de cruzamento no objeto, com os vértices e nós superiores e inferiores igualmente espaçados. Mesmo padrão alternado em toda a circunferência; não misturar V apertado, X aberto e triângulos desiguais. Apenas perspectiva pode reduzir a abertura aparente nos extremos. As duas cordas horizontais continuam ligando todos os nós.
 

@@ -33,8 +33,6 @@ Se já existir uma skill com esse nome, preserve-a antes de atualizar. Em outros
 
 ## Referências visuais
 
-![Berimbau](references/Berimbau-Dark.png)
-
 ![Berimbau em seis ângulos](references/Berimbau-Seis-Angulos.png)
 
 ![Atabaque em seis ângulos](references/Atabaque-Seis-Angulos-Inclinados.png)
